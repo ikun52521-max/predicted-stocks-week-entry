@@ -1,8 +1,10 @@
 # Harbor Equity Momentum
 
-![make.fun](https://make.fun/badge/predicted-stocks-week-entry.svg)
+![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)
+![rank](https://make.fun/badge/predicted-stocks-week-01/ikun52521-max/predicted-stocks-week-entry/rank.svg)
+![reward](https://make.fun/badge/predicted-stocks-week-01/ikun52521-max/predicted-stocks-week-entry/reward.svg)
 
-Entry for the make.fun bounty **predicted-stocks-week-01** — race a live
+Entry for the make.fun bounty [predicted-stocks-week-01](https://make.fun/bounty/predicted-stocks-week-01) — race a live
 US equities bot on predicted.gg across five NYSE sessions, scored by
 annualized MPPM(gamma=10) over daily splits, top 25 share $100.
 
